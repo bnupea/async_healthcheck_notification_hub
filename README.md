@@ -319,10 +319,9 @@ This project is licensed under the MIT License. See [LICENSE](LICENSE) file for 
 
 ## 👨‍💻 Author
 
-**tumbexp** — Pavlodar, Kazakhstan
+**Nuraziz Mukhamedkali** — Astana, Kazakhstan
 
-- GitHub: [@your-username](https://github.com/your-username)
-- LinkedIn: [Your Profile](https://linkedin.com/in/yourprofile)
+- GitHub: [@bnupea](https://github.com/bnupea)
 
 ---
 
